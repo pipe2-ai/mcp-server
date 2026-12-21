@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.pipe2/mcp",
+  "title": "Pipe2.ai - AI Video Editor",
+  "description": "AI video editor and composable media pipelines: edit footage, run video, audio, and image tools.",
+  "websiteUrl": "https://pipe2.ai",
+  "version": "1.1.0",
+  "repository": {
+    "url": "https://github.com/pipe2-ai/mcp-server",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.pipe2.ai/mcp"
+    }
+  ]
+}
