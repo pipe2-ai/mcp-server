@@ -9,6 +9,7 @@ Official hosted [Model Context Protocol (MCP)](https://modelcontextprotocol.io/)
 - **Official MCP Registry:** [`ai.pipe2/mcp`](https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.pipe2)
 - **Glama Connector:** [`glama.ai/mcp/connectors/ai.pipe2/mcp`](https://glama.ai/mcp/connectors/ai.pipe2/mcp)
 - **Documentation:** [pipe2.ai/docs/mcp/](https://pipe2.ai/docs/mcp/) · [Setup Guide](https://pipe2.ai/mcp)
+- **Chrome Extension:** [pipe2.ai/chrome-extension](https://pipe2.ai/chrome-extension)
 
 ## Quick Setup
 
