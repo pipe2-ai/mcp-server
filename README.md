@@ -1,5 +1,7 @@
 # Pipe2.ai MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pipe2-ai-mcp-server-1f585932/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pipe2-ai-mcp-server-1f585932)
+
 Official hosted [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **[Pipe2.ai](https://pipe2.ai)** — a chat-first AI video editor and composable media platform. Connect Claude, ChatGPT, Cursor, VS Code, or any MCP-compatible assistant to edit videos, burn captions, reframe clips to 9:16, dub audio, isolate vocals, generate video, images, voiceovers, music, and sound effects, and manage your assets and credits.
 
 - **Endpoint (Streamable HTTP):** `https://mcp.pipe2.ai/mcp`
